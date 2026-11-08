@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Leading engineering consultancy specializing in civil, structural, mechanical, electrical, and environmental engineering. We provide innovative solutions in construction, manufacturing, energy, and sustainability. Our expert team delivers cost-effective, efficient, and eco-friendly engineering services tailored to your needs. Contact us today for expert consultation!">
+    <meta name="keywords" content="engineering consultancy, civil engineering, structural design, mechanical engineering, industrial solutions, electrical engineering, energy consulting, renewable energy, construction planning, project management, sustainable engineering">
+    <meta name="author" content="younis" />
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <title>About-AFEC</title>
+    <link rel="icon" href="images/logo/white-logo.png">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+    <link href="https://fonts.googleapis.com/css?family=Baloo+Chettan|Dosis:400,600,700|Poppins:400,600,700&display=swap" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="responsive.css" rel="stylesheet" />
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="bootstrap-grid.css" rel="stylesheet"/>
+    <link href="bootstrap-grid.min.css" rel="stylesheet"/>
+    <link href="bootstrap-reboot.css" rel="stylesheet"/>
+    <link href="bootstrap.min.css" rel="stylesheet"/>
+    <link href="responsive.css" rel="stylesheet"/>
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://awtadalfahd-ec.com/sitemap.xml">
+  </head>
+  <body>
+    <header class="header_section" dir="ltr">
+      <div class="container"> 
+        <div class="header_nav">
+          <a class="navbar-brand brand_desktop" href="index-ar.html">
+            <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/logo.png" alt="Logo" />
+          </a>
+          <div class="main_nav">
+            <div class="top_nav">
+              <ul class="UP-NAV">
+                <li class="">
+                  <a class="UP-NAV" href="tel:0237602426">
+                    <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/telephone.png" alt="telephone" />
+                    <span> 02 376 02 426</span>
+                  </a>
+                </li>
+                <li class="UP-NAV">
+                  <a class="" href="MAILTO:INFO@AWTADALFAHD-ec.COM">
+                    <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/mail.png" alt="" />
+                    <span>INFO@AWTADALFAHD-EC.COM</span>
+                  </a>
+                </li>
+                <li class="UP-NAV">
+                  <a class="ZTA" href="#map" id="..." scroll-to="#map">
+                    <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/location.png" alt="" />
+                    <span>الدقي - الجيزة - مصر</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="bottom_nav">
+              <nav class="navbar navbar-expand-lg custom_nav-container">
+                <a class="navbar-brand brand_mobile" href="index-ar.html">
+                  <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/logo.png" alt="" />
+                </a>
+                <button class="navbar-toggler" type="button" onclick="openNav()">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
+                    <ul class="navbar-nav" dir="rtl">
+                      <li class="nav-item active" >
+                        <a class="nav-link" href="index-ar.html">الرئيسية<span class="sr-only">(current)</span></a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="about-ar.html">عنا</a>
+                      </li>
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                          خدماتنا
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="servicesDropdown">
+                            <a class="dropdown-item" href="b2b-ar.html">خدمات المقاولين</a>
+                            <a class="dropdown-item" href="b2c-ar.html">خدمات الملاك</a>
+                        </div>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="portfolio-ar.html">مشاريعنا</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="contact-ar.html">تواصل معنا</a>
+                      </li>
+                      <li class="nav-item" style="padding-left: 20%; font-size: 1rem; font-weight: bolder;"  >
+                        <a class="nav-link" href="about.html">En</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div id="mySidenav" class="sidenav">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      <a href="index-ar.html">الرئيسية</a>
+      <a href="about-ar.html">عنا</a>
+      <a href="b2b-ar.html">المقاولين</a>
+      <a href="b2c-ar.html">الافراد</a>
+      <a href="portfolio-ar.html">مشاريعنا</a>
+      <a href="contact-ar.html">تواصل معنا</a>
+      <a href="about.html">En</a>   
+     </div>
+     <section class="fun-section">
+      <div class="fun-container">
+        <div class="fun-photo">
+          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/about-1.jpg" alt="Fun Photo">
+        </div>
+        <div class="fun-paragraph">
+          <div class="fun-header-box">
+            <h2 class="fun-header">من هي أوتاد الفهد للاستشارات الهندسية؟</h2>
+          </div>
+          <p class="typing-effect" style="color: #003E69;">
+            تُعد شركة أوتاد الفهد للاستشارات الهندسية إحدى الشركات الاستشارية الهندسية الواعدة والمتميزة، التي تقدم خدماتها للسوق الخليجي. ومن خلال فريق عمل يضم أكثر من 50 مهندسًا من ذوي الكفاءة والخبرة، نجمع بين الخبرة الفنية المتخصصة والفهم العميق لطبيعة الأسواق المحلية، لنقدم لعملائنا حلولًا هندسية متكاملة وفق أعلى المعايير. تمتد خبراتنا لتشمل القطاعات السكنية والتجارية والمؤسسية، حيث نتخصص في تقديم مجموعة متكاملة من الخدمات الهندسية، بما في ذلك التصميم والتخطيط وإعداد المخططات التنفيذية ومستندات التشييد والمناقصات. كما نمتلك خبرات متخصصة وشاملة في مختلف التخصصات الهندسية، بما يشمل الهندسة الميكانيكية والكهربائية والإنشائية والمعمارية. وانطلاقًا من خبرتنا الواسعة في مجال خدمات التشييد والبناء، يكرّس فريقنا جهوده لتحقيق التميّز ومواصلة الابتكار والتطوير، بما يضمن تلبية تطلعات عملائنا وتجاوز توقعاتهم.
+          </p>
+        </div>
+      </div>
+    </section>
+    <div class="fun-section-new">
+      <div class="fun-container-new">
+        <div class="fun-photo-new">
+          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/about-2.jpg" alt="Sample Image">
+        </div>
+        <div class="fun-paragraph-new">
+          <div class="fun-header-box">
+            <h2 class="fun-header">رؤيتنا</h2>
+          </div>
+          <div class="typing-effect-new" style=" color: #003E69;">
+             أن نكون من أبرز مكاتب الاستشارات الهندسية في مجال التشييد والبناء في منطقة الشرق الأوسط، وأن نحظى بمكانة رائدة وسمعة متميزة على مستوى المنطقة بفضل حلولنا المبتكرة، وكفاءتنا التشغيلية، وشراكاتنا الموثوقة. ونسعى إلى أن نكون الشريك الاستشاري المفضل والموثوق لدى عملائنا والمقاولين، وأن نساهم في تحقيق نجاحاتهم من خلال التعاون الفعّال وتقديم خدمات استثنائية وفق أعلى معايير الجودة والاحترافية.          </div>
+        </div>
+      </div>
+    </div>
+    <section class="fun-section">
+      <div class="fun-container">
+        <div class="fun-photo">
+          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/about-3.jpg" alt="Fun Photo">
+        </div>
+        <div class="fun-paragraph">
+          <div class="fun-header-box">
+            <h2 class="fun-header">مهمتنا</h2>
+          </div>
+          <p class="about-pra">
+           نقدم تصاميم وحلولًا هندسية مبتكرة ومخصصة تراعي الميزانيات، وتلبي احتياجات العملاء والمقاولين على حد سواء، مع توفير حلول مستدامة في مجالي الهندسة الميكانيكية والكهربائية. وتتمثل أولويتنا في تقديم خدمات سريعة وموثوقة، مع الحفاظ على التواصل المستمر والفعّال مع عملائنا طوال مراحل التنفيذ. ومن خلال تطبيق مفاهيم الهندسة القيمية، إلى جانب تقديم الدعم الفني والمتابعة بعد البيع خلال مرحلة التنفيذ، نحرص على توفير تجربة استثنائية تعزز الثقة ورضا العملاء، وترسّخ شراكات طويلة الأمد.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="fun-section-new" >
+      <div class="fun-container-new">
+        <div class="fun-photo-new">
+          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/cons1.jpg" alt="Sample Image">
+        </div>
+        <div class="fun-paragraph-new" dir="rtl">
+          <div class="fun-header-box">
+            <h2 class="fun-header">مبادئنا وقيمنا</h2>
+          </div>
+            <ul style="color: #003E69; list-style: circle;" >
+              <li><p class="abul-header">التميّز</p> 
+               <p class="abul-pragraph kad">نسعى إلى تحقيق أعلى مستويات التميّز في كل مشروع، مع الالتزام بالدقة والجودة والاهتمام بأدق التفاصيل في جميع مراحل تقديم خدماتنا.</p>
+              </li>
+              <li><p class="abul-header">التعاون والعمل المشترك</p> 
+                <p class="abul-pragraph kad">نؤمن بأهمية العمل بروح الفريق الواحد مع عملائنا وشركائنا وأفراد فريقنا، لتحقيق النجاح المشترك والوصول إلى نتائج استثنائية.           </p>    
+              </li>
+              <li><p class="abul-header">الهندسة القيمية</p> 
+                <p class="abul-pragraph kad">نعمل على تطوير التصاميم وتحسين العمليات لتحقيق أفضل النتائج الممكنة، مع تحقيق التوازن بين الكفاءة الوظيفية والجودة والتكلفة الاقتصادية.</p> 
+              </li>
+              <li><p class="abul-header">النزاهة والمصداقية</p> 
+                <p class="abul-pragraph kad"> نلتزم في جميع تعاملاتنا بالصدق والشفافية والاحترافية، بما يعزز الثقة ويرسّخ علاقات تعاون وشراكات طويلة الأمد مع عملائنا وكافة الأطراف المعنية.</p> 
+              </li>
+              <li><p class="abul-header ">التركيز على رضا العملاء</p> 
+                <p class="abul-pragraph kad">يأتي عملاؤنا في صميم اهتمامنا وجميع أعمالنا. ونحرص على بناء علاقات قوية ومستدامة من خلال فهم أهدافهم وتطلعاتهم، وتقديم حلول تتجاوز توقعاتهم وتلبي احتياجاتهم.</p> 
+              </li>
+              <li><p class="abul-header ">الابتكار والتطوير</p>
+                <p class="abul-pragraph kad">نتبنى الإبداع ونوظّف أحدث التقنيات لتقديم حلول مبتكرة ومصممة خصيصًا لتلبية احتياجات عملائنا وتطلعاتهم المختلفة.</p> 
+              </li>
+            </ul>
+        </div>
+      </div>
+    </section>
+    <div class="layout_padding">
+      <div class="client_section">
+       <div class="heading_container">
+         <div class="clxt-section">
+           <div class="clxt-with-line" >
+              <span class="short-clxt">شركاؤنا</span>
+              <div class="vertical-clxt"></div>
+              <span class="phrase-clxt">بناء شراكات قوية ومستدامة مع العملاء من خلال تقديم رؤى وحلول مخصصة تسهم في تحقيق النجاح وتعزيز الابتكار.</span>
+           </div>
+         </div>       
+        </div>
+        <div class="client-logos-container ">
+          <div class="client-logos">
+              <div class="client-logo">
+                 <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p1.jpg" alt="Client 1">
+              </div>
+              <div class="client-logo">
+                  <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p2.png" alt="Client 2">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p3.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p4.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p5.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p6.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p7.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/p8.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/10.png" alt="Client 1">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/11.png" alt="Client 2">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/12.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/13.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/14.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/15.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/16.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/17.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/18.png" alt="Client 1">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/19.png" alt="Client 2">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/20.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/21.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/22.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/23.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/24.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/25.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/26.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/27.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/28.png" alt="Client 1">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/29.png" alt="Client 2">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/30.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/31.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/32.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/33.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/34.png" alt="Client 3">
+              </div>
+              <div class="client-logo">
+                <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/35.png" alt="Client 3">
+             </div>
+           </div>
+         </div>
+       </div>
+     </div>
+    </div>
+   <div class="footer_box ">
+                 <div class="footer_logo">
+                    <a href="index-ar.html"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/white-logo.png" alt="Logo"></a>
+                 </div>
+                 <div class="footer_map " >
+                    <div class="map-box">
+                      <h3><a href="https://maps.app.goo.gl/kzd7RcBhLcsNbbMi9">Our Location</a></h3>
+                      <div id="map" class="map"></div>
+                    </div>
+                 </div>
+                 <div class="footer_social">
+                  <div class="social_box">
+                     <a href="https://www.facebook.com/profile.php?id=61571919225036" target="_blank">
+                         <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/facebook.png" alt="Facebook">
+                     </a>
+                     <a href="https://x.com/awtadalfahdec" target="_blank">
+                         <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/x.png" alt="x">
+                     </a>
+                     <a href="https://www.tiktok.com/@awtadalfahdec" target="_blank">
+                               <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/tiktok.png" alt="tiktok">
+                     </a>
+                     <a href="#" target="_blank">
+                        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/instagram.png" alt="Instagram" >
+                     </a>
+                     <a href="https://www.youtube.com/channel/UCgns7esrrPOTWPSIyTox71w" target="_blank">
+                        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/youtube.png" alt="YouTube">
+                     </a>
+                     <a href="https://maps.app.goo.gl/kzd7RcBhLcsNbbMi9" target="_blank">
+                         <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/location.png" alt="Location">
+                     </a>
+                  </div>
+                   <div class="contact_info">
+                     <a class="" href="mailto:INFO@AWTADALFAHD-EC.COM"><p>Info@AWTADALFAHD-EC.com</p></a>
+                     <a class="" href="tel:0237602426"><p>02 (376) 024 26</p></a>
+                   </div>
+                   <div class="footer_copy" id="map">
+                        <p>&copy; 2025 All Rights Reserved TO AWTADALFAHD-EG. by <a href="#">Y</a></p>
+                   </div>
+                 </div>
+               </div>
+             </div>
+          </div>
+       </div>
+     </div>
+     <a href="https://wa.me/+966594501033" class="whatsapp-button" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+     </a>
+     <button class="scrolltopbutton"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144937/uparrow.png" ></button>
+    <script> 
+      document.addEventListener('DOMContentLoaded', function() {
+      const scrollButton = document.querySelector('.scrolltopbutton');
+  
+      window.addEventListener('scroll', function() {
+          if (window.scrollY > 300) { 
+              scrollButton.style.display = 'flex';
+          } else {
+              scrollButton.style.display = 'none';
+          }
+      });
+  
+      scrollButton.addEventListener('click', function() {
+          window.scrollTo({
+              top: 0,
+              behavior: 'smooth' 
+          });
+      });
+      });
+  </script>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script>
+       var map = L.map('map').setView([30.033830, 31.210686], 13);  
+       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+       }).addTo(map);
+
+      L.marker([30.033830, 31.210686]).addTo(map)
+        .bindPopup('AWTADALFAHD')
+        .openPopup();
+    </script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const dropdowns = document.querySelectorAll('.navbar-nav .nav-item.dropdown');
+          dropdowns.forEach(function(item) {
+          const dropdownMenu = item.querySelector('.dropdown-menu');
+          let isDropdownOpen = false;
+          item.addEventListener('mouseenter', function() {
+        if (!isDropdownOpen) {
+   
+          dropdownMenu.style.display = 'block';
+          dropdownMenu.style.position = 'absolute';
+          dropdownMenu.style.top = '100%'; 
+          dropdownMenu.style.left = '0'; 
+          dropdownMenu.style.width = '32vw'; 
+          dropdownMenu.style.maxWidth = '32vw';
+          dropdownMenu.style.zIndex = '9999'; 
+          dropdownMenu.style.overflow = 'visible'; 
+       }
+       });
+
+         item.addEventListener('mouseleave', function() {
+        if (!isDropdownOpen) {
+           dropdownMenu.style.display = 'none'; 
+         }
+       });
+        item.addEventListener('click', function(event) {
+        event.stopPropagation(); 
+        isDropdownOpen = !isDropdownOpen;
+       if (isDropdownOpen) {
+        dropdownMenu.style.display = 'block';
+        dropdownMenu.style.position = 'absolute';
+        dropdownMenu.style.top = '100%';
+        dropdownMenu.style.left = '0';
+        dropdownMenu.style.width = '32vw';
+        dropdownMenu.style.maxWidth = '32vw'; 
+        dropdownMenu.style.zIndex = '9999'; 
+        dropdownMenu.style.overflow = 'visible';
+      } else {
+        dropdownMenu.style.display = 'none'; 
+       }
+      });
+
+
+       document.addEventListener('click', function() {
+       if (isDropdownOpen) {
+          isDropdownOpen = false;
+          dropdownMenu.style.display = 'none'; 
+        }
+        });
+        });
+       });
+    </script>
+    <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+          function openNav() {
+             document.getElementById("mySidenav").style.width = "40%";
+           }
+
+          function closeNav() {
+             document.getElementById("mySidenav").style.width = "0";
+           }
+    </script>
+    <span class="hhh" id="siteseal"><script async type="text/javascript" src="https://seal.godaddy.com/getSeal?sealID=HDCkve9x2KO77g0l5ANa6V6mpdYfPLZIhm9M7cbm8ZZxwqQwoX1g6utyWfN8"></script></span>
+
+  </body>
+</html>
