@@ -1,474 +1,201 @@
 <!DOCTYPE html>
-<html >
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Leading engineering consultancy specializing in civil, structural, mechanical, electrical, and environmental engineering. We provide innovative solutions in construction, manufacturing, energy, and sustainability. Our expert team delivers cost-effective, efficient, and eco-friendly engineering services tailored to your needs. Contact us today for expert consultation!">
-    <meta name="keywords" content="engineering consultancy, civil engineering, structural design, mechanical engineering, industrial solutions, electrical engineering, energy consulting, renewable energy, construction planning, project management, sustainable engineering">
-    <meta name="author" content="younis" />
-    <meta name="robots" content="index, follow">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <title>About-AFEC</title>
-    <link rel="icon" href="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
-    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
-    <link href="https://fonts.googleapis.com/css?family=Baloo+Chettan|Dosis:400,600,700|Poppins:400,600,700&display=swap" rel="stylesheet" />
-    <link href="style.css" rel="stylesheet" />
-    <link href="responsive.css" rel="stylesheet" />
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <link href="bootstrap-grid.css" rel="stylesheet"/>
-    <link href="bootstrap-grid.min.css" rel="stylesheet"/>
-    <link href="bootstrap-reboot.css" rel="stylesheet"/>
-    <link href="bootstrap.min.css" rel="stylesheet"/>
-    <link href="responsive.css" rel="stylesheet"/>
-    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://awtadalfahd-ec.com/sitemap.xml">
-  </head>
-  <body>
-    <header class="header_section" dir="ltr">
-      <div class="container"> 
-        <div class="header_nav">
-          <a class="navbar-brand brand_desktop" href="index-ar.html">
-            <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/logo.png" alt="Logo" />
-          </a>
-          <div class="main_nav">
-            <div class="top_nav">
-              <ul class="UP-NAV">
-                <li class="">
-                  <a class="UP-NAV" href="tel:0237602426">
-                    <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/telephone.png" alt="telephone" />
-                    <span> 02 376 02 426</span>
-                  </a>
-                </li>
-                <li class="UP-NAV">
-                  <a class="" href="MAILTO:INFO@AWTADALFAHD-ec.COM">
-                    <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/mail.png" alt="" />
-                    <span>INFO@AWTADALFAHD-EC.COM</span>
-                  </a>
-                </li>
-                <li class="UP-NAV">
-                  <a class="ZTA" href="#map" id="..." scroll-to="#map">
-                    <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/location.png" alt="" />
-                    <span>الدقي - الجيزة - مصر</span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div class="bottom_nav">
-              <nav class="navbar navbar-expand-lg custom_nav-container">
-                <a class="navbar-brand brand_mobile" href="index-ar.html">
-                  <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/logo.png" alt="" />
-                </a>
-                <button class="navbar-toggler" type="button" onclick="openNav()">
-                  <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                  <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
-                    <ul class="navbar-nav" dir="rtl">
-                      <li class="nav-item active" >
-                        <a class="nav-link" href="index-ar.html">الرئيسية<span class="sr-only">(current)</span></a>
-                      </li>
-                      <li class="nav-item">
-                        <a class="nav-link" href="about-ar.html">عنا</a>
-                      </li>
-                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                          خدماتنا
-                        </a>
-                        <div class="dropdown-menu" aria-labelledby="servicesDropdown">
-                            <a class="dropdown-item" href="b2b-ar.html">خدمات المقاولين</a>
-                            <a class="dropdown-item" href="b2c-ar.html">خدمات الملاك</a>
-                        </div>
-                      </li>
-                      <li class="nav-item">
-                        <a class="nav-link" href="portfolio-ar.html">مشاريعنا</a>
-                      </li>
-                      <li class="nav-item">
-                        <a class="nav-link" href="contact-ar.html">تواصل معنا</a>
-                      </li>
-                      <li class="nav-item" style="padding-left: 20%;"  >
-                        <a class="nav-link" href="portfolio.html">En</a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </nav>
-            </div>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشاريعنا | أوتاد الفهد للاستشارات الهندسية</title>
+<meta name="description" content="حلول مبتكرة ترتقي بمستوى التميّز في الاستشارات الهندسية.">
+<meta name="theme-color" content="#003E69">
+<link rel="canonical" href="https://awtadalfahd-ec.com/portfolio-ar.html">
+<link rel="alternate" hreflang="en" href="https://awtadalfahd-ec.com/portfolio.html">
+<link rel="alternate" hreflang="ar" href="https://awtadalfahd-ec.com/portfolio-ar.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مشاريعنا | أوتاد الفهد للاستشارات الهندسية">
+<meta property="og:description" content="حلول مبتكرة ترتقي بمستوى التميّز في الاستشارات الهندسية.">
+<meta property="og:image" content="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1200/cvila_4.jpg">
+<link rel="icon" href="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_64/white-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+<div class="topbar">
+  <div class="container">
+    <ul class="contact-list">
+      <li><a href="tel:+20237602426"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="ltr">02 3760 2426</span></a></li>
+      <li><a href="mailto:info@awtadalfahd-ec.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@awtadalfahd-ec.com</a></li>
+      <li><a href="https://maps.app.goo.gl/kzd7RcBhLcsNbbMi9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>الدقي، الجيزة، مصر</a></li>
+    </ul>
+    <ul class="social"><li><a href="https://www.facebook.com/profile.php?id=61571919225036" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2h-3.1C10.4 2 9.7 4.6 9.7 6.3v2.2H7.5V12h2.2v10H14V12h2.9l.4-3.5z"/></svg></a></li><li><a href="https://x.com/awtadalfahdec" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a></li><li><a href="https://www.tiktok.com/@awtadalfahdec" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2-2.8V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.7 7.7 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCgns7esrrPOTWPSIyTox71w" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15V9l5.8 3z"/></svg></a></li></ul>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index-ar.html" aria-label="أوتاد الفهد للاستشارات الهندسية"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_240/logo.png" alt="أوتاد الفهد للاستشارات الهندسية" width="120" height="54"></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a class="nav-link" href="index-ar.html">الرئيسية</a></li>
+        <li><a class="nav-link" href="about-ar.html">من نحن</a></li>
+        <li class="has-dropdown">
+          <button class="nav-link" type="button" aria-expanded="false" aria-haspopup="true">خدماتنا <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="dropdown">
+            <a href="b2b-ar.html"><strong>خدمات المقاولين</strong><small>المناقصات، التخطيط، العقود</small></a>
+            <a href="b2c-ar.html"><strong>خدمات الملاك</strong><small>التصميم، BIM، الموافقات</small></a>
           </div>
-        </div>
-      </div>
- 
-    </header>
-  
-    <div id="mySidenav" class="sidenav">
-      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html">عنا</a>
-      <a href="b2b.html">المقاولين</a>
-      <a href="b2c.html">الملاك</a>
-      <a href="portfolio.html">المشاريع</a>
-      <a href="contact.html">تواصل معنا</a>
-      <a href="portfolio.html">En</a>
+        </li>
+        <li><a class="nav-link" href="portfolio-ar.html" aria-current="page">مشاريعنا</a></li>
+        <li><a class="nav-link" href="contact-ar.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="lang-switch" href="portfolio.html" lang="en" hreflang="en" title="English">EN</a>
+      <a class="btn btn-primary" href="contact-ar.html">تواصل معنا <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-     <div class="portfolio-container">
-      <div class="text-section">
-        <div class="text-with-line">
-          <span class="short-text">AFEC</span>
-          <div class="vertical-line"></div>
-          <span class="phrase-por">حلول مبتكرة ترتقي بمستوى التميّز في الاستشارات الهندسية.</span>
-        </div>
-      </div>
-      <div class="hide" style="height: 50px; "></div>
-      <hr class="hr-port" style="width: 30%;">
-      <div class="hide" style="height: 100px; "></div>
-      <div class="container-port">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144709/banayat_1.jpg" loading="lazy" class="image-port img1" alt="Image 1">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144709/banayat_2.jpg" loading="lazy" class="image-port img2" alt="Image 2">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144709/banayat_3.jpg" loading="lazy" class="image-port img3" alt="Image 3">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png" loading="lazy" class="no-slider image-port img4" alt="Image 4">
-          <div class="circle-port" aria-label="Rajhi Project"><a href="#">بنايات السعيد</a></div>
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png" loading="lazy" class="no-slider image-port img5" alt="Image 5">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144709/banayat_4.jpg" loading="lazy" class="image-port img6" alt="Image 6">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144709/banayat_5.jpg" loading="lazy" class="image-port img7" alt="Image 7">
-          <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144709/banayat_6.jpg" loading="lazy" class="image-port img8" alt="Image 8">
-      </div>
-      <div id="slider-modal" class="slider-modal">
-        <span class="close" onclick="closeSlider()">&times;</span>
-        <div class="slider-container">
-            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
-            <img class="slider-img" id="slider-img" alt="Slider Image">
-            <button class="next" onclick="changeSlide(1)">&#10095;</button>
-        </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="bg"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1800/mall_1.jpg" alt="" fetchpriority="high"></div>
+  <div class="container">
+    <span class="eyebrow">مشاريع أوتاد الفهد</span>
+    <h1>مشاريعنا</h1>
+    <p>حلول مبتكرة ترتقي بمستوى التميّز في الاستشارات الهندسية.</p>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index-ar.html">الرئيسية</a><span>/</span><span aria-current="page">مشاريعنا</span></nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="eyebrow">مشاريعنا</span><h2>مختارات من أعمالنا</h2></div><p>تمكين الشركات من خلال حلول مصممة خصيصًا لاحتياجاتها، عبر الاستشارات الاستراتيجية التي تحوّل التحديات إلى فرص للنمو والتطور.</p></div>
+    <div class="filter-bar reveal" role="group" aria-label="تصفية المشاريع"><button type="button" class="chip active" data-filter="all" aria-pressed="true">الكل <span>8</span></button><button type="button" class="chip" data-filter="res" aria-pressed="false">سكني <span>4</span></button><button type="button" class="chip" data-filter="com" aria-pressed="false">تجاري <span>2</span></button><button type="button" class="chip" data-filter="hos" aria-pressed="false">ضيافة <span>1</span></button><button type="button" class="chip" data-filter="mix" aria-pressed="false">متعدد الاستخدامات <span>1</span></button></div>
+    <div class="projects-bento">
+    <button type="button" class="project-card reveal" id="project-banayat" data-key="banayat" data-cat="res" data-catname="سكني" data-title="بنايات السعيد" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/banayat_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/banayat_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/banayat_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/banayat_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/banayat_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/banayat_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/banayat_1.jpg" alt="بنايات السعيد" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/banayat_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/banayat_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/banayat_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>سكني</small><strong>بنايات السعيد</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-fit" data-key="fit" data-cat="com" data-catname="تجاري" data-title="فتنس تايم" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/fit_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/fit_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/fit_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/fit_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/fit_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/fit_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/fit_1.jpg" alt="فتنس تايم" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/fit_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/fit_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/fit_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>تجاري</small><strong>فتنس تايم</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-hotel" data-key="hotel" data-cat="hos" data-catname="ضيافة" data-title="فندق" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/hotel_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/hotel_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/hotel_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/hotel_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/hotel_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/hotel_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/hotel_1.jpg" alt="فندق" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/hotel_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/hotel_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/hotel_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>ضيافة</small><strong>فندق</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-mall" data-key="mall" data-cat="com" data-catname="تجاري" data-title="مول خريص" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/mall_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/mall_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/mall_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/mall_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/mall_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/mall_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/mall_1.jpg" alt="مول خريص" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/mall_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/mall_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/mall_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>تجاري</small><strong>مول خريص</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-ville" data-key="ville" data-cat="res" data-catname="سكني" data-title="فيلا سكنية" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ville_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ville_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ville_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ville_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ville_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ville_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/ville_1.jpg" alt="فيلا سكنية" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ville_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ville_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ville_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>سكني</small><strong>فيلا سكنية</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-cvila" data-key="cvila" data-cat="res" data-catname="سكني" data-title="فيلا كلاسيك" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/cvila_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/cvila_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/cvila_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/cvila_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/cvila_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/cvila_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/cvila_1.jpg" alt="فيلا كلاسيك" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/cvila_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/cvila_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/cvila_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>سكني</small><strong>فيلا كلاسيك</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-ringr" data-key="ringr" data-cat="mix" data-catname="متعدد الاستخدامات" data-title="الدائري الشرقي" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ringr_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ringr_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ringr_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ringr_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ringr_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ringr_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/ringr_1.jpg" alt="الدائري الشرقي" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ringr_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ringr_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ringr_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>متعدد الاستخدامات</small><strong>الدائري الشرقي</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
+    <button type="button" class="project-card reveal" id="project-ohod" data-key="ohod" data-cat="res" data-catname="سكني" data-title="جنة أحد" data-images='["https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ohod_1.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ohod_2.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ohod_3.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ohod_4.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ohod_5.jpg", "https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1600/ohod_6.jpg"]'>
+      <img class="cover" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_1000/ohod_1.jpg" alt="جنة أحد" loading="lazy">
+      <span class="count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>6 صور</span>
+      <span class="thumbs" aria-hidden="true"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ohod_2.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ohod_3.jpg" alt="" loading="lazy"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_160/ohod_4.jpg" alt="" loading="lazy"></span>
+      <span class="caption"><small>سكني</small><strong>جنة أحد</strong><span class="more">عرض الصور <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+    </button>
     </div>
-      <div class="hide" style="height: 150px;"></div>
-      <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/fit_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/fit_2.jpg" class="image-port img2" alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/fit_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png" class="image-port img4 no-slider" alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#">Fitness Time</a></div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png" class="image-port img5 no-slider" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/fit_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/fit_5.jpg" class="image-port img7" alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/fit_6.jpg" class="image-port img8" alt="Image 8">
+  </div>
+</section>
+<section class="cta-band">
+  <div class="container">
+    <div class="reveal">
+      <h2>لديك مشروع؟ دعنا نتحدث عنه.</h2>
+      <p>أخبرنا بما تخطط لبنائه، وسيتواصل معك مهندسونا.</p>
     </div>
-    <div class="hide" style="height: 150px;"></div>
-    <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/hotel_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/hotel_2.jpg" class="image-port img2" alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/hotel_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png" class="no-slider image-port img4" alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#">فندق</a></div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144464/white-logo.png" class="no-slider image-port img5" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/hotel_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/hotel_5.jpg" class="image-port img7" alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/hotel_6.jpg" class="image-port img8" alt="Image 8">
+    <div class="actions reveal">
+      <a class="btn btn-light" href="contact-ar.html">تواصل معنا <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="https://wa.me/966594501033" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg> واتساب</a>
     </div>
-    <div class="hide" style="height: 150px;"></div>
-    <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/mall_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/mall_2.jpg" class="image-port img2" alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/mall_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img4" alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#"></a>مول خوريس</div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png"  class="no-slider image-port img5" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/mall_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/mall_5.jpg" class="image-port img7" alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/mall_6.jpg" class="image-port img8" alt="Image 8">
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <img class="logo" src="https://res.cloudinary.com/o4uwuwtd/image/upload/f_auto,q_auto,w_240/white-logo.png" alt="أوتاد الفهد للاستشارات الهندسية" loading="lazy">
+      <p>مكتب استشارات هندسية يخدم السوق الخليجي بخدمات التصميم والتخطيط ونمذجة معلومات البناء والمناقصات وإدارة المشاريع.</p>
+      <div class="social"><a href="https://www.facebook.com/profile.php?id=61571919225036" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2h-3.1C10.4 2 9.7 4.6 9.7 6.3v2.2H7.5V12h2.2v10H14V12h2.9l.4-3.5z"/></svg></a><a href="https://x.com/awtadalfahdec" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a><a href="https://www.tiktok.com/@awtadalfahdec" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2-2.8V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.7 7.7 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg></a><a href="https://www.youtube.com/channel/UCgns7esrrPOTWPSIyTox71w" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15V9l5.8 3z"/></svg></a></div>
     </div>
-    <div class="hide" style="height: 150px;"></div>
-    <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ville_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ville_2.jpg" class="image-port img2" alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ville_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img4" alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#">فبلا</a></div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img5" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ville_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ville_5.jpg" class="image-port img7" alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ville_6.jpg" class="image-port img8" alt="Image 8">
+    <div>
+      <h4>الشركة</h4>
+      <ul>
+        <li><a href="index-ar.html">الرئيسية</a></li>
+        <li><a href="about-ar.html">من نحن</a></li>
+        <li><a href="portfolio-ar.html">مشاريعنا</a></li>
+        <li><a href="contact-ar.html">تواصل معنا</a></li>
+      </ul>
     </div>
-    <div class="hide" style="height: 150px;"></div>
-    <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/cvila_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/cvila_2.jpg" class="image-port img2" alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/cvila_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img4" alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#"></a>فيلا كلاسيك</div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img5" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/cvila_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/cvila_5.jpg" class="image-port img7" alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/cvila_6.jpg" class="image-port img8" alt="Image 8">
+    <div>
+      <h4>الخدمات</h4>
+      <ul>
+        <li><a href="b2b-ar.html">خدمات المقاولين</a></li>
+        <li><a href="b2c-ar.html">خدمات الملاك</a></li>
+      </ul>
     </div>
-
-    <div class="hide" style="height: 150px;"></div>
-    <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ringr_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ringr_2.jpg" class="image-port img2 " alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ringr_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img4 " alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#"></a>الدائري الشرقي</div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="image-port img5 no-slider" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ringr_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ringr_5.jpg" class="image-port img7 " alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ringr_6.jpg" class="image-port img8" alt="Image 8">
+    <div>
+      <h4>التواصل</h4>
+      <ul class="footer-contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a class="ltr" href="tel:+20237602426">02 3760 2426</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@awtadalfahd-ec.com">info@awtadalfahd-ec.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://maps.app.goo.gl/kzd7RcBhLcsNbbMi9" target="_blank" rel="noopener">الدقي، الجيزة، مصر</a></li>
+      </ul>
     </div>
-
-    <div class="hide" style="height: 150px;"></div>
-    <hr class="hr-port">
-      <div class="hide" style="height: 150px;"></div>
-
-      <div class="container-port">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ohod_1.jpg" class="image-port img1" alt="Image 1">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ohod_2.jpg" class="image-port img2" alt="Image 2">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ohod_3.jpg" class="image-port img3" alt="Image 3">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img4" alt="Image 4">
-        <div class="circle-port" aria-label="Rajhi Project"><a href="#">جنة أحد</time></a></div>
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" class="no-slider image-port img5" alt="Image 5">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ohod_4.jpg" class="image-port img6" alt="Image 6">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ohod_5.jpg" class="image-port img7" alt="Image 7">
-        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/ohod_6.jpg" class="image-port img8" alt="Image 8">
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© <span data-year>2026</span> أوتاد الفهد للاستشارات الهندسية. جميع الحقوق محفوظة.</span>
+      <a href="index.html" lang="en">English</a>
     </div>
-
-    
-    <div class="hide" style="height: 150px;"></div>
-     </div>
-    <div class="footer_box ">
-                 <div class="footer_logo">
-                    <a href="index.html"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/white-logo.png" alt="Logo"></a>
-                 </div>
-                 <div class="footer_map " >
-                    <div class="map-box">
-                      <h3><a href="https://maps.app.goo.gl/kzd7RcBhLcsNbbMi9">Our Location</a></h3>
-                      <div id="map" class="map"></div>
-                    </div>
-                 </div>
-                 <div class="footer_social">
-                  <div class="social_box">
-                     <a href="https://www.facebook.com/profile.php?id=61571919225036" target="_blank">
-                         <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/facebook.png" alt="Facebook">
-                     </a>
-                     <a href="https://x.com/awtadalfahdec" target="_blank">
-                         <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/x.png" alt="x">
-                     </a>
-                     <a href="https://www.tiktok.com/@awtadalfahdec" target="_blank">
-                               <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/tiktok.png" alt="tiktok">
-                     </a>
-                     <a href="#" target="_blank">
-                        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/instagram.png" alt="Instagram" >
-                     </a>
-                     <a href="https://www.youtube.com/channel/UCgns7esrrPOTWPSIyTox71w" target="_blank">
-                        <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/youtube.png" alt="YouTube">
-                     </a>
-                     <a href="https://maps.app.goo.gl/kzd7RcBhLcsNbbMi9" target="_blank">
-                         <img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/location.png" alt="Location">
-                     </a>
-                  </div>
-                   <div class="contact_info">
-                     <a class="" href="mailto:INFO@AWTADALFAHD-EC.COM"><p>Info@AWTADALFAHD-EC.com</p></a>
-                     <a class="" href="tel:0237602426"><p>02 (376) 024 26</p></a>
-                   </div>
-                   <div class="footer_copy" id="map">
-                        <p>&copy; 2025 All Rights Reserved TO AWTADALFAHD-EG. by <a href="#">Y</a></p>
-                   </div>
-                 </div>
-               </div>
-             </div>
-          </div>
-       </div>
-     </div>
-    <a href="https://wa.me/+966594501033" class="whatsapp-button" target="_blank">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
-     </a>
-    <button class="scrolltopbutton"><img src="https://res.cloudinary.com/o4uwuwtd/image/upload/v1794144833/uparrow.png" ></button>
-    <script> 
-      document.addEventListener('DOMContentLoaded', function() {
-      const scrollButton = document.querySelector('.scrolltopbutton');
-  
-      // Show or hide the button based on scroll position
-      window.addEventListener('scroll', function() {
-          if (window.scrollY > 300) { // Show button after scrolling 300px
-              scrollButton.style.display = 'flex';
-          } else {
-              scrollButton.style.display = 'none';
-          }
-      });
-  
-      // Scroll to top when the button is clicked
-      scrollButton.addEventListener('click', function() {
-          window.scrollTo({
-              top: 0,
-              behavior: 'smooth' // Smooth scroll
-          });
-      });
-      });
-  </script>
-    <script>
-      const images = document.querySelectorAll('.image-port:not(.no-slider)');
-      const modal = document.getElementById('slider-modal');
-      const modalImg = document.getElementById('slider-img');
-      let currentIndex = 0;
-      
-      images.forEach((img, index) => {
-        img.addEventListener('click', () => {
-          currentIndex = index;
-          modal.style.display = 'flex';
-          modalImg.src = img.src;
-        });
-      });
-      
-      function closeSlider() {
-        modal.style.display = 'none';
-      }
-      
-      function changeSlide(direction) {
-        currentIndex += direction;
-        if (currentIndex < 0) {
-          currentIndex = images.length - 1;
-        } else if (currentIndex >= images.length) {
-          currentIndex = 0;
-        }
-        modalImg.src = images[currentIndex].src;
-      }
-      </script>
-  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
-  <script>
-     var map = L.map('map').setView([30.033830, 31.210686], 13);  
-     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-     }).addTo(map);
-
-     L.marker([30.033830, 31.210686]).addTo(map)
-         .bindPopup('AWTADALFAHD')
-         .openPopup();
-  </script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
-  <script>
- document.addEventListener("DOMContentLoaded", function () {
-     const dropdowns = document.querySelectorAll('.navbar-nav .nav-item.dropdown');
-     dropdowns.forEach(function(item) {
-     const dropdownMenu = item.querySelector('.dropdown-menu');
-     let isDropdownOpen = false;
-    item.addEventListener('mouseenter', function() {
-       if (!isDropdownOpen) {
-       
-         dropdownMenu.style.display = 'block';
-         dropdownMenu.style.position = 'absolute';
-         dropdownMenu.style.top = '100%'; 
-         dropdownMenu.style.left = '0'; 
-        dropdownMenu.style.width = '32vw'; 
-         dropdownMenu.style.maxWidth = '32vw';
-         dropdownMenu.style.zIndex = '9999'; 
-           dropdownMenu.style.overflow = 'visible'; 
-        }
-       });
-
-        item.addEventListener('mouseleave', function() {
-          if (!isDropdownOpen) {
-           dropdownMenu.style.display = 'none'; 
-         }
-       });
-        item.addEventListener('click', function(event) {
-        event.stopPropagation(); 
-        isDropdownOpen = !isDropdownOpen;
-
-        if (isDropdownOpen) {
-       
-          dropdownMenu.style.display = 'block';
-          dropdownMenu.style.position = 'absolute';
-          dropdownMenu.style.top = '100%';
-          dropdownMenu.style.left = '0';
-          dropdownMenu.style.width = '32vw';
-          dropdownMenu.style.maxWidth = '32vw'; 
-          dropdownMenu.style.zIndex = '9999'; 
-          dropdownMenu.style.overflow = 'visible';
-        } else {
-       
-          dropdownMenu.style.display = 'none'; 
-        }
-      });
-
-   
-      document.addEventListener('click', function() {
-       if (isDropdownOpen) {
-      
-          isDropdownOpen = false;
-          dropdownMenu.style.display = 'none'; 
-        }
-      });
-    });
-  });
-  </script>
-  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
-  <script type="text/javascript" src="js/bootstrap.js"></script>
-  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
-  </script>
-  <script>
-     function openNav() {
-         document.getElementById("mySidenav").style.width = "40%";
-      }
-
-       function closeNav() {
-         document.getElementById("mySidenav").style.width = "0";
-       }
-  </script>
-  <script type="text/javascript">
-     $(".owl-carousel").owlCarousel({
-        loop: true,
-        margin: 10,
-        nav: true,
-        navText: [],
-        autoplay: true,
-        autoplayHoverPause: true,
-        responsive: {
-           0: {
-             items: 1
-           },
-           600: {
-             items: 2
-           },
-           1000: {
-              items: 2
-            }
-        }
-      });
-
-     $(".owl_carousel1").owlCarousel({
-         loop: true,
-         margin: 25,
-         nav: true,
-         navText: [],
-         autoplay: true,
-         autoplayHoverPause: true,
-         responsive: {
-            0: {
-                items: 1
-            },
-            600: {
-               items: 2
-            },
-            1000: {
-               items: 2
-            }
-          }
-       });
-  </script>
-  <span class="hhh" id="siteseal"><script async type="text/javascript" src="https://seal.godaddy.com/getSeal?sealID=HDCkve9x2KO77g0l5ANa6V6mpdYfPLZIhm9M7cbm8ZZxwqQwoX1g6utyWfN8"></script></span>
+  </div>
+</footer>
+<a class="float-wa" href="https://wa.me/966594501033" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+<button class="to-top" type="button" aria-label="Top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصور">
+  <div class="lightbox-top">
+    <div class="lb-head"><small class="lb-cat"></small><strong class="lb-title"></strong></div>
+    <div class="lb-tools"><span class="lb-count"></span>
+      <button class="lb-btn lb-close" type="button" aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  </div>
+  <div class="lightbox-stage">
+    <button class="lb-btn lb-prev" type="button" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <div class="lb-frame"><span class="lb-spinner" aria-hidden="true"></span><img src="" alt=""></div>
+    <button class="lb-btn lb-next" type="button" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="lb-progress"><span></span></div>
+  <div class="lightbox-thumbs"></div>
+  <div class="lb-projects">
+    <button class="lb-proj lb-proj-prev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span><small>المشروع السابق</small><b></b></span></button>
+    <button class="lb-proj lb-proj-next" type="button"><span><small>المشروع التالي</small><b></b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</div>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
