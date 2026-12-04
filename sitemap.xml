@@ -1,59 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <!-- Homepage - Most important -->
-    <url>
-        <loc>https://awtadalfahd-ec.com/</loc>
-        <lastmod>2025-02-09</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>1.0</priority>
-    </url>
-
-    <!-- About Page - Less frequently updated -->
-    <url>
-        <loc>https://awtadalfahd-ec.com/about</loc>
-        <lastmod>2025-02-17</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <!-- Business Pages - Higher priority but not daily -->
-    <url>
-        <loc>https://awtadalfahd-ec.com/b2b</loc>
-        <lastmod>2025-02-17</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://awtadalfahd-ec.com/b2c</loc>
-        <lastmod>2025-02-17</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Contact Page - Likely changes only if company info changes -->
-    <url>
-        <loc>https://awtadalfahd-ec.com/contact</loc>
-        <lastmod>2025-02-09</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.5</priority>
-    </url>
-
-    <!-- Portfolio - Might be updated with new work -->
-    <url>
-        <loc>https://awtadalfahd-ec.com/portfolio</loc>
-        <lastmod>2025-02-17</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Profile - Usually static -->
-    <url>
-        <loc>https://awtadalfahd-ec.com/profile</loc>
-        <lastmod>2025-02-09</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.5</priority>
-    </url>
-
+  <url><loc>https://awtadalfahd-ec.com/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/index-ar.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/about.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/about-ar.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/b2b.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/b2b-ar.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/b2c.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/b2c-ar.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/portfolio.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/portfolio-ar.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/contact.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://awtadalfahd-ec.com/contact-ar.html</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
