@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.awtadalfahd-ec.com/sitemap.xml
+
+Sitemap: https://awtadalfahd-ec.com/sitemap.xml
